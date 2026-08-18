@@ -1,0 +1,19 @@
+# CodeIgniter 3 - ignore file
+application/cache/*
+!application/cache/index.html
+application/logs/*
+!application/logs/index.html
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Composer / vendor (jika dipakai)
+vendor/
+node_modules/
+
+# Temp
+*.log
